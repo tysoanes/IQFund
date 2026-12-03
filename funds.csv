@@ -1,100 +1,101 @@
 ticker,name,category,class,expense_ratio,price,low_52w,high_52w,ma_200,return_3m,return_6m,return_1y,return_5y,volatility,max_drawdown,pe,pe_10y_avg,yield,rsi,currency,quote_currency,as_of
-VWRL,Vanguard FTSE All-World UCITS ETF,Global stocks,eq,,136.767,119.02,142.2,134.3157,-1.15,-0.57,11.64,10.6,12.5,-17.5,,,1.41,54.0,GBP,GBP,2026-12-02
-VWRP,Vanguard FTSE All-World UCITS ETF USD Accumulation,Global stocks,eq,,141.56,122.26,147.18,138.4458,-1.19,-0.6,11.61,10.5,12.5,-17.6,,,0.0,54.0,GBP,GBP,2026-12-02
-FWRG,Invesco FTSE All-World UCITS ETF USD Accumulation,Global stocks,eq,,6.984,6.026,7.247,6.8204,-0.89,-0.47,11.76,,13.2,-18.9,,,0.0,54.0,GBP,GBp,2026-12-02
-SSAC,iShares MSCI All Country World UCITS ETF USD Acc,Global stocks,eq,0.2,90.7073,78.22,94.27,88.6611,-1.1,-0.44,11.63,10.6,12.7,-18.0,,,0.0,54.0,GBP,GBp,2026-12-02
-SWDA,iShares Core MSCI World UCITS ETF USD (Acc),Developed world,eq,0.2,108.6,93.18,111.83,105.4067,-0.26,1.18,11.17,11.0,12.6,-18.5,,,0.0,54.0,GBP,GBp,2026-12-02
-IWRD,iShares MSCI World UCITS ETF USD (Dist),Developed world,eq,0.5,77.8651,67.26,80.13,75.8004,-0.41,0.53,10.0,9.4,12.7,-19.1,,,0.01,54.0,GBP,GBp,2026-12-02
-HMWO,HSBC MSCI World UCITS ETF,Developed world,eq,0.15,36.7031,31.705,37.8225,35.7135,-0.32,0.73,10.13,9.4,12.7,-19.0,,,0.01,55.0,GBP,GBp,2026-12-02
-VEVE,Vanguard FTSE Developed World UCITS ETF USD Distributing,Developed world,eq,,106.53,91.92,110.42,104.1286,-0.72,0.14,12.34,11.2,12.7,-18.3,,,1.36,54.0,GBP,GBP,2026-12-02
-VHVG,Vanguard FTSE Developed World UCITS ETF USD Accumulation,Developed world,eq,,112.68,96.47,116.76,109.6767,-0.7,0.16,12.3,11.2,12.5,-18.0,,,0.0,54.0,GBP,GBP,2026-12-02
-WLDS,iShares MSCI World Small Cap UCITS ETF USD (Acc),Global small cap,eq,0.35,7.728,6.6865,7.974,7.5699,-0.87,0.4,15.15,7.6,14.4,-21.6,,,0.0,57.0,GBP,GBP,2026-12-02
-AVGS,Avantis Global Small Cap Value UCITS ETF USD Acc,Global small value,eq,0.39,21.3613,17.7057,22.1374,20.8913,-2.23,2.14,21.32,,17.2,-22.0,11.3,,0.0,54.0,GBP,USD,2026-12-02
-MVOL,iShares Edge MSCI World Minimum Volatility UCITS ETF USD (Acc),Global min volatility,eq,0.3,61.4118,53.2718,61.4118,56.8436,6.02,11.67,11.29,6.9,10.8,-11.2,19.7,,0.0,63.0,GBP,USD,2026-12-02
-IWFQ,iShares Edge MSCI World Quality Factor UCITS ETF USD (Acc),Global quality factor,eq,0.3,67.7073,57.73,68.93,64.7167,2.09,5.53,13.72,9.9,12.1,-18.0,,,0.0,55.0,GBP,GBp,2026-12-02
-IWFV,iShares Edge MSCI World Value Factor UCITS ETF USD (Acc),Global value factor,eq,0.3,58.03,43.61,62.18,56.3824,-4.02,-3.94,32.43,16.6,14.2,-13.8,,,0.0,54.0,GBP,GBp,2026-12-02
-IWFM,iShares Edge MSCI World Momentum Factor UCITS ETF USD (Acc),Global momentum factor,eq,0.3,77.35,68.88,93.9,82.4119,-8.22,-12.09,7.28,9.3,19.7,-25.1,,,0.0,49.0,GBP,GBp,2026-12-02
-VUAG,Vanguard S&P 500 UCITS ETF USD Accumulation,US large cap blend,eq,,110.22,92.98,114.36,106.372,0.27,1.12,11.15,12.0,13.8,-20.9,,,0.0,54.0,GBP,GBP,2026-12-02
-CSP1,iShares Core S&P 500 UCITS ETF USD (Acc),US large cap blend,eq,0.07,614.5597,518.44,637.82,593.1639,0.25,1.08,11.09,12.0,13.7,-20.8,,,0.0,54.0,GBP,GBp,2026-12-02
-IUSA,iShares Core S&P 500 UCITS ETF B,US large cap blend,eq,0.07,56.72,48.0525,73.8225,55.1425,0.05,0.67,10.11,10.6,26.7,-23.2,,,0.01,47.0,GBP,GBp,2026-12-02
-SPXP,Invesco S&P 500 UCITS ETF,US large cap blend,eq,0.05,11.454,9.653,11.882,11.048,0.28,1.22,11.26,12.1,13.7,-20.8,,,0.0,54.0,GBP,GBp,2026-12-02
-HSPX,HSBC S&P 500 UCITS ETF,US large cap blend,eq,0.09,57.5694,48.738,59.706,55.6596,0.31,0.73,10.18,10.7,13.7,-21.2,,,0.01,54.0,GBP,GBp,2026-12-02
-IGUS,iShares S&P 500 GBP Hedged UCITS ETF (Acc),US large cap (GBP hedged),eq,0.2,170.0,146.61,179.74,168.9455,-3.38,-2.46,8.94,10.3,14.6,-25.7,23.2,,0.0,50.0,GBP,GBp,2026-12-02
-VNRT,Vanguard FTSE North America UCITS ETF,US total market,eq,,139.15,117.7025,144.105,134.3696,0.37,1.41,11.31,11.7,13.8,-21.1,,,0.96,55.0,GBP,GBP,2026-12-02
-XDEW,Xtrackers S&P 500 Equal Weight UCITS ETF 1C,US equal weight,eq,0.2,93.8992,78.8529,93.8992,87.2473,4.25,8.68,18.55,9.4,19.7,-19.3,20.7,,0.0,61.0,GBP,USD,2026-12-02
-SPY4,State Street SPDR S&P 400 US Mid Cap UCITS ETF,US mid cap,eq,0.3,87.672,76.4767,90.4413,85.1484,1.55,1.34,13.97,7.5,18.0,-26.3,19.4,,0.0,60.0,GBP,USD,2026-12-02
-R2US,State Street SPDR Russell 2000 US Small Cap UCITS ETF,US small cap,eq,0.3,62.2258,53.3454,67.0307,61.4742,-2.3,-1.88,14.54,6.3,20.9,-30.0,14.9,,0.0,57.0,GBP,USD,2026-12-02
-IUQA,iShares Edge MSCI USA Quality Factor UCITS ETF USD (Acc),US quality factor,eq,0.2,14.2204,11.9004,14.5225,13.512,2.87,5.57,13.36,10.8,14.6,-20.6,25.6,,0.0,55.0,GBP,USD,2026-12-02
-MOGB,VanEck Morningstar US ESG Wide Moat UCITS ETF,US wide moat,eq,0.49,54.29,43.89,54.355,48.5671,4.71,16.65,12.89,6.0,13.9,-22.7,,,0.0,63.0,GBP,GBP,2026-12-02
-EQQQ,Invesco EQQQ NASDAQ-100 UCITS ETF,US growth (Nasdaq 100),eq,0.3,514.42,428.81,576.62,514.9398,-2.52,-7.42,9.17,12.0,19.2,-28.1,,,0.0,52.0,GBP,GBp,2026-12-02
-CNX1,iShares NASDAQ 100 UCITS ETF USD (Acc),US growth (Nasdaq 100),eq,0.3,1209.1,1006.3,1355.3,1209.6777,-2.5,-7.35,9.5,12.4,19.3,-27.5,,,0.0,52.0,GBP,GBp,2026-12-02
-IITU,iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc),Sector: tech,eq,0.15,34.99,27.92,41.83,35.6184,-7.41,-11.95,9.58,17.3,23.9,-28.0,,,0.0,48.0,GBP,GBp,2026-12-02
-IUFS,iShares S&P 500 Financials Sector UCITS ETF USD (Acc),Sector: financials,eq,0.15,12.9919,10.6632,13.1241,11.9723,2.68,15.43,10.61,10.2,17.0,-19.1,15.3,,0.0,58.0,GBP,USD,2026-12-02
-IUHC,iShares S&P 500 Health Care Sector UCITS ETF USD (Acc),Sector: health,eq,0.15,11.3256,8.4698,11.5878,9.7576,9.57,29.63,20.75,8.9,16.1,-19.7,29.7,,0.0,54.0,GBP,USD,2026-12-02
-IUES,iShares S&P 500 Energy Sector UCITS ETF USD (Acc),Sector: energy,eq,0.15,10.3812,6.8102,11.0886,9.4513,2.75,15.82,47.09,22.4,23.1,-24.6,15.8,,0.0,56.0,GBP,USD,2026-12-02
-USDV,State Street SPDR S&P US Dividend Aristocrats UCITS ETF Dis,US dividend growth,eq,0.35,69.31,57.12,69.31,63.2197,8.96,15.08,21.67,8.8,11.4,-16.3,,,2.17,69.0,GBP,GBP,2026-12-02
-FUSD,Fidelity US Quality Income UCITS ETF Inc,US dividend income,eq,0.3,10.2699,8.841,10.4591,9.8796,1.33,4.64,12.47,11.5,13.9,-20.2,21.3,,1.39,54.0,GBP,USD,2026-12-02
-JEGP,JPM Global Equity Premium Income Active UCITS ETF - USD (dist),Covered-call income,eq,0.35,20.657,18.816,21.005,19.6662,6.62,13.98,10.57,,15.1,-21.0,,,8.32,65.0,GBP,GBp,2026-12-02
-SMGB,VanEck Semiconductor UCITS ETF,Sector: semiconductors,eq,0.35,65.63,43.47,94.19,72.8163,-13.67,-23.7,42.6,24.9,37.4,-41.1,,,0.0,48.0,GBP,GBP,2026-12-02
-SEMI,iShares MSCI Global Semiconductors UCITS ETF USD Acc,Sector: semiconductors,eq,0.35,12.26,7.773,18.366,13.6437,-13.48,-25.39,49.82,16.3,39.5,-45.2,,,0.0,49.0,GBP,GBP,2026-12-02
-INRG,iShares Global Clean Energy Transition UCITS ETF USD (Dist),Clean energy,eq,0.65,6.7475,6.0125,10.055,7.9282,-8.07,-32.89,-6.44,-7.1,33.9,-58.5,,,0.01,53.0,GBP,GBp,2026-12-02
-HEAL,iShares Healthcare Innovation UCITS ETF USD (Acc),Healthcare innovation,eq,0.4,8.7073,6.2091,8.7073,7.3099,10.5,34.06,27.76,4.7,18.2,-31.0,25.0,,0.0,61.0,GBP,USD,2026-12-02
-RBOT,iShares Automation & Robotics UCITS ETF USD (Acc),Robotics & automation,eq,0.4,14.4584,11.2401,17.3884,14.7322,-6.21,-7.04,18.04,6.7,25.0,-33.1,29.7,,0.0,49.0,GBP,USD,2026-12-02
-ISPY,L&G Cyber Security UCITS ETF,Cyber security,eq,0.69,38.35,20.26,39.43,30.7393,17.82,18.0,59.1,15.8,27.4,-28.2,,,0.0,58.0,GBP,GBp,2026-12-02
-AIAG,L&G Artificial Intelligence UCITS ETF,Artificial intelligence,eq,0.49,26.5825,19.098,33.71,26.9055,-7.17,-12.8,22.95,13.3,28.5,-37.9,,,0.0,49.0,GBP,GBp,2026-12-02
-ESGB,VanEck Video Gaming and eSports UCITS ETF A USD,Video gaming,eq,0.55,51.71,42.67,53.47,46.4894,10.03,15.0,-4.73,9.8,19.2,-34.4,,,0.0,60.0,GBP,GBP,2026-12-02
-DFNG,VanEck Defense ETF A USD Acc,Defence,eq,0.55,43.145,39.075,55.55,46.4653,-3.23,-9.18,-0.56,,22.7,-29.7,,,0.0,58.0,GBP,GBP,2026-12-02
-WDEP,WisdomTree Europe Defence UCITS ETF - EUR Acc,Defence,eq,0.4,26.0061,23.755,30.8375,27.0486,-3.89,-0.89,5.22,,32.3,-25.5,,,0.0,58.0,GBP,GBp,2026-12-02
-NUCG,VanEck Uranium and Nuclear Technologies UCITS ETF A USD Acc,Uranium & nuclear,eq,0.55,30.265,25.92,50.22,39.9449,-22.46,-34.96,-26.09,,36.9,-50.2,,,0.0,51.0,GBP,GBP,2026-12-02
-DAGB,VanEck Crypto& Blockchain Innovators ETF A USD Acc,Crypto & blockchain stocks,eq,0.65,6.53,5.575,12.03,9.4154,-32.14,-45.3,-34.37,-13.4,68.4,-88.9,,,0.0,44.0,GBP,GBP,2026-12-02
-IB1T,iShares Bitcoin ETP,Crypto: bitcoin,eq,,4.5542,4.3865,7.2255,5.345,-19.93,-8.73,-33.74,,41.7,-49.4,,,0.0,34.0,GBP,GBP,2026-12-02
-ISF,iShares Core FTSE 100 UCITS ETF GBP (Dist),UK large cap (FTSE 100),eq,0.07,10.6103,9.4,10.676,10.3279,0.6,3.86,11.84,8.7,11.4,-13.2,16.6,,3.05,60.0,GBP,GBp,2026-12-02
-CUKX,iShares VII PLC - iShares Core FTSE 100 ETF GBP Acc,UK large cap (FTSE 100),eq,0.07,225.1386,194.04,225.8,216.4239,1.53,6.47,15.34,12.7,11.4,-12.9,16.6,,0.0,60.0,GBP,GBp,2026-12-02
-VUKE,Vanguard FTSE 100 UCITS ETF,UK large cap (FTSE 100),eq,,47.2632,42.17,47.595,45.9338,1.56,6.34,15.08,12.6,11.3,-12.8,15.3,,3.11,60.0,GBP,GBP,2026-12-02
-VUKG,Vanguard FTSE 100 UCITS ETF GBP Accumulation,UK large cap (FTSE 100),eq,,58.7862,50.79,58.84,56.5125,1.62,6.38,15.15,12.8,11.5,-12.2,15.3,,1.24,60.0,GBP,GBP,2026-12-02
-VMID,Vanguard FTSE 250 UCITS ETF,UK mid cap (FTSE 250),eq,,37.0553,31.905,38.305,35.9573,0.29,5.61,14.21,4.5,12.9,-28.8,15.4,,3.42,49.0,GBP,GBP,2026-12-02
-VMIG,Vanguard FTSE 250 UCITS ETF GBP Accumulation,UK mid cap (FTSE 250),eq,,46.19,38.99,47.645,44.4038,-0.22,5.3,13.84,4.6,13.0,-28.8,15.4,,1.22,48.0,GBP,GBP,2026-12-02
-MIDD,iShares FTSE 250 UCITS ETF GBP (Dist),UK mid cap (FTSE 250),eq,0.4,22.445,19.376,23.2,21.8051,-0.5,3.05,9.95,1.0,13.2,-30.5,15.4,,3.12,49.0,GBP,GBp,2026-12-02
-IUKD,iShares UK Dividend UCITS ETF GBP (Dist),UK dividend,eq,0.4,10.158,8.924,10.508,10.0342,-1.0,2.59,10.79,6.8,12.2,-24.0,14.5,,4.61,54.0,GBP,GBp,2026-12-02
-UKDV,State Street SPDR S&P UK Dividend Aristocrats UCITS ETF,UK dividend,eq,0.3,13.588,11.544,13.942,12.987,3.2,11.8,20.62,8.7,13.3,-18.6,16.8,,3.62,56.0,GBP,GBP,2026-12-02
-VEUR,Vanguard FTSE Developed Europe UCITS ETF,Europe,eq,,42.28,38.38,43.8,41.9391,-1.26,1.9,10.9,9.9,12.2,-16.1,,,2.77,55.0,GBP,GBP,2026-12-02
-VERX,Vanguard FTSE Developed Europe ex UK UCITS ETF Distributing,Europe ex UK,eq,,42.0134,38.085,43.985,41.9466,-2.18,0.56,9.44,9.0,13.0,-19.2,,,2.63,54.0,GBP,GBP,2026-12-02
-IMEU,iShares Core MSCI Europe UCITS ETF EUR (Dist),Europe,eq,0.12,33.935,30.885,35.365,33.7442,-1.49,0.78,7.95,7.0,12.1,-17.3,,,0.03,54.0,GBP,GBp,2026-12-02
-VJPN,Vanguard FTSE Japan UCITS ETF USD Distributing,Japan,eq,,38.0525,32.6975,40.575,37.5186,-1.22,1.24,16.81,9.8,17.6,-15.8,,,1.88,56.0,GBP,GBP,2026-12-02
-IJPN,iShares MSCI Japan UCITS ETF USD (Dist),Japan,eq,0.59,18.31,15.74,19.66,18.0548,-1.4,0.58,15.14,7.7,18.1,-17.2,,,0.02,56.0,GBP,GBp,2026-12-02
-VAPX,Vanguard FTSE Developed Asia Pacific ex Japan UCITS ETF USD Distributing,Asia Pacific ex Japan,eq,,30.735,23.24,38.145,32.168,-8.38,-16.43,33.2,11.0,22.0,-28.2,,,2.29,54.0,GBP,GBP,2026-12-02
-IAPD,iShares Asia Pacific Dividend UCITS ETF USD (Dist),Asia Pacific dividend,eq,0.59,23.839,20.485,24.46,23.5282,-1.63,0.66,13.14,6.9,12.5,-18.4,,,0.04,57.0,GBP,GBp,2026-12-02
-VFEM,Vanguard FTSE Emerging Markets UCITS ETF USD Distributing,Emerging markets,eq,,57.88,53.865,63.625,59.8828,-6.03,-6.8,5.39,5.6,15.5,-17.2,,,2.22,52.0,GBP,GBP,2026-12-02
-EMIM,iShares Core MSCI EM IMI UCITS ETF USD (Acc),Emerging markets,eq,0.18,37.68,32.42,43.76,39.1029,-7.56,-11.88,13.22,7.2,18.2,-22.0,,,0.0,52.0,GBP,GBp,2026-12-02
-IEEM,iShares MSCI EM UCITS ETF USD (Dist),Emerging markets,eq,0.18,45.84,39.455,53.6675,47.5971,-7.52,-12.71,12.84,5.0,18.8,-22.9,,,0.02,53.0,GBP,GBp,2026-12-02
-FRIN,Franklin FTSE India UCITS ETF,India,eq,0.19,33.55,28.63,33.935,30.6439,8.65,11.96,-1.09,4.9,14.6,-22.4,,,0.0,68.0,GBP,GBP,2026-12-02
-HMCH,HSBC MSCI China UCITS ETF,China,eq,0.3,5.025,4.755,6.58,5.5643,-9.42,-14.35,-21.72,-5.2,23.3,-41.9,,,0.02,48.0,GBP,GBp,2026-12-02
-VHYL,Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Distributing,Global dividend income,eq,0.29,70.105,60.15,70.67,67.6487,0.43,5.69,19.09,12.2,9.9,-12.8,,,2.69,58.0,GBP,GBP,2026-12-02
-VHYG,Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulation,Global dividend income,eq,,81.0684,67.55,81.66,77.5204,0.48,5.83,19.24,12.2,10.0,-12.8,,,0.0,58.0,GBP,GBP,2026-12-02
-GBDV,State Street SPDR S&P Global Dividend Aristocrats UCITS ETF,Global dividend growth,eq,0.45,30.0,27.1,30.96,29.2505,0.99,7.0,13.11,8.4,10.3,-16.2,,,4.0,63.0,GBP,GBP,2026-12-02
-IGLT,iShares Core UK Gilts UCITS ETF GBP (Dist),Bonds: UK gilts,bond,0.07,9.465,9.4,10.16,9.6735,1.51,0.51,0.16,-4.5,7.0,-33.5,,,4.49,40.0,GBP,GBP,2026-12-02
-VGOV,Vanguard U.K. Gilt UCITS ETF,Bonds: UK gilts,bond,,15.321,15.073,16.368,15.5177,1.47,0.21,-0.31,-6.1,7.3,-37.4,,,4.65,49.0,GBP,GBP,2026-12-02
-GILS,Amundi Core UK Government Bond UCITS ETF Dist,Bonds: UK gilts,bond,0.05,5.0555,4.8787,5.2031,5.0009,1.58,1.11,-2.35,-6.8,6.8,-34.7,,,3.15,54.0,GBP,GBp,2026-12-02
-IGLS,iShares UK Gilts 0-5yr UCITS ETF GBP (Dist),Bonds: short UK gilts,bond,0.07,125.96,124.57,129.37,126.0609,0.64,1.1,1.91,1.7,2.1,-8.4,,,3.97,57.0,GBP,GBP,2026-12-02
-INXG,iShares £ Index-Linked Gilts UCITS ETF GBP (Dist),Bonds: index-linked gilts,bond,0.1,10.474,10.442,11.844,11.0218,1.04,-1.14,0.56,-10.7,10.2,-50.9,,,7.48,35.0,GBP,GBP,2026-12-02
-SLXX,iShares Core £ Corp Bond UCITS ETF GBP (Dist),Bonds: sterling corporate,bond,0.2,118.31,116.68,124.87,119.8452,0.33,-0.39,0.26,-1.1,5.5,-28.8,,,5.21,53.0,GBP,GBP,2026-12-02
-IS15,iShares £ Corp Bond 0-5yr UCITS ETF GBP (Dist),Bonds: short sterling corporate,bond,0.2,100.23,99.27,104.14,101.3488,0.34,0.88,2.11,2.7,2.8,-11.6,15.4,,4.74,53.0,GBP,GBP,2026-12-02
-ERNS,iShares £ Ultrashort Bond UCITS ETF GBP (Dist),Bonds: ultra-short,bond,0.09,101.2766,100.39,102.8,101.0708,0.83,1.92,3.89,4.0,0.8,-0.4,,,5.29,59.0,GBP,GBP,2026-12-02
-CSH2,Multi Units Luxembourg - Amundi Smart Overnight Return GBP Hedged UCITS ETF Acc,Bonds: cash / overnight,bond,0.1,5.0525,4.8484,5.0525,4.972,1.06,2.11,4.24,4.1,0.4,-0.2,0.1,,0.0,90.0,GBP,GBp,2026-12-02
-VAGP,Vanguard Global Aggregate Bond UCITS ETF GBP Hedged Income,Bonds: global aggregate (GBP hedged),bond,,21.825,21.53,22.91,22.1836,0.08,-0.77,-0.14,-0.6,4.0,-16.9,,,3.68,48.0,GBP,GBP,2026-12-02
-VAGS,Vanguard Global Aggregate Bond UCITS ETF GBP Hedged Accumulation,Bonds: global aggregate (GBP hedged),bond,,25.69,25.18,26.23,25.7495,0.14,-0.95,-0.33,-0.5,4.1,-16.9,,,1.52,50.0,GBP,GBP,2026-12-02
-IDTG,iShares $ Treasury Bond 20+yr UCITS ETF GBP Hedged (Dist),Bonds: long US Treasury,bond,0.1,2.759,2.6375,3.085,2.8679,-1.43,-4.59,-5.61,-9.4,12.4,-44.3,,,4.81,45.0,GBP,GBP,2026-12-02
-IBTS,iShares $ Treasury Bond 1-3yr UCITS ETF USD (Dist),Bonds: short US Treasury,bond,0.07,96.85,93.39,97.9,95.1068,4.12,4.37,3.13,2.6,6.2,-16.3,,,3.94,66.0,GBP,GBP,2026-12-02
-VUCP,Vanguard USD Corporate Bond UCITS ETF,Bonds: US corporate,bond,,34.7102,33.77,36.08,34.8051,3.03,1.41,0.23,0.5,6.7,-12.6,,,5.26,58.0,GBP,GBP,2026-12-02
-GHYS,iShares Global High Yield Corp Bond GBP Hedged UCITS ETF (Dist),Bonds: high yield (GBP hedged),hy,0.55,85.3417,84.63,90.53,88.0996,-2.09,-1.06,-0.81,2.9,4.6,-14.5,10.3,,6.03,47.0,GBP,GBP,2026-12-02
-SEMB,iShares J.P. Morgan $ EM Bond UCITS ETF USD (Dist),Bonds: emerging markets,hy,0.45,66.75,65.61,70.62,67.9922,-0.82,-3.22,-5.55,-3.8,7.0,-21.7,,,0.06,53.0,GBP,GBp,2026-12-02
-SGLN,iShares Physical Gold ETC,Gold,gold,,54.3867,51.23,76.9,63.237,-13.41,-16.17,-11.67,16.0,20.1,-33.4,,,0.0,44.0,GBP,GBp,2026-12-02
-PHGP,WisdomTree Physical Gold,Gold,gold,,259.79,244.76,368.02,302.3246,-13.49,-16.3,-11.89,15.7,19.9,-33.5,,,0.0,44.0,GBP,GBp,2026-12-02
-SGLP,Invesco Physical Gold ETC,Gold,gold,,269.606,254.23,381.19,313.5954,-13.45,-16.23,-11.71,16.0,19.9,-33.3,,,0.0,44.0,GBP,GBp,2026-12-02
-PHSP,WisdomTree Physical Silver,Silver,gold,,31.01,26.9,75.375,44.8109,-29.22,-39.56,-22.14,14.6,41.2,-64.3,,,0.0,44.0,GBP,GBp,2026-12-02
-ICOM,iShares Diversified Commodity Swap UCITS ETF,Commodities (broad),gold,0.19,7.5632,5.8387,8.2694,7.4591,-4.38,0.94,24.73,10.9,16.0,-28.5,,,0.0,52.0,GBP,USD,2026-12-02
-GDGB,VanEck Gold Miners UCITS ETF,Gold miners,eq,0.53,69.57,59.86,96.75,74.2875,-14.55,-5.49,2.08,23.5,38.7,-38.1,,,0.0,53.0,GBP,GBP,2026-12-02
-GJGB,VanEck Junior Gold Miners UCITS ETF,Junior gold miners,eq,0.55,68.45,57.68,105.39,78.3752,-21.08,-13.66,-4.34,21.5,43.5,-45.3,,,0.0,52.0,GBP,GBP,2026-12-02
-IWDP,iShares Developed Markets Property Yield UCITS ETF USD (Dist),Global property,reit,0.59,18.9179,17.69,20.325,18.9569,0.96,0.78,4.38,-2.6,12.2,-30.3,,,0.03,60.0,GBP,GBp,2026-12-02
-IUKP,iShares UK Property UCITS ETF GBP (Dist),UK property,reit,0.4,4.4209,3.7645,4.7285,4.3031,0.26,8.24,5.72,-7.7,18.2,-45.6,13.9,,4.27,51.0,GBP,GBp,2026-12-02
-IUSP,iShares US Property Yield UCITS ETF USD (Dist),US property,reit,0.4,24.5084,21.37,26.2,24.0807,2.75,2.77,11.16,-0.8,14.7,-31.3,,,0.03,59.0,GBP,GBp,2026-12-02
+VWRL,Vanguard FTSE All-World UCITS ETF,Global stocks,eq,,137.63,119.02,142.2,134.3682,-1.28,0.49,13.05,10.7,12.5,-17.5,,,1.41,56.0,GBP,GBP,2026-12-03
+VWRP,Vanguard FTSE All-World UCITS ETF USD Accumulation,Global stocks,eq,,142.42,122.26,147.18,138.5067,-1.29,0.44,13.01,10.7,12.6,-17.6,,,0.0,56.0,GBP,GBP,2026-12-03
+FWRG,Invesco FTSE All-World UCITS ETF USD Accumulation,Global stocks,eq,,7.034,6.026,7.247,6.8235,-0.96,0.63,13.23,,13.2,-18.9,,,0.0,56.0,GBP,GBp,2026-12-03
+SSAC,iShares MSCI All Country World UCITS ETF USD Acc,Global stocks,eq,0.2,91.28,78.22,94.27,88.7015,-1.21,0.53,13.11,10.8,12.7,-18.0,,,0.0,56.0,GBP,GBp,2026-12-03
+SWDA,iShares Core MSCI World UCITS ETF USD (Acc),Developed world,eq,0.2,109.19,93.18,111.83,105.4587,-0.53,1.99,12.49,11.1,12.6,-18.5,,,0.0,56.0,GBP,GBp,2026-12-03
+IWRD,iShares MSCI World UCITS ETF USD (Dist),Developed world,eq,0.5,78.21,67.26,80.13,75.8337,-0.76,1.26,11.33,9.5,12.7,-19.1,,,0.01,56.0,GBP,GBp,2026-12-03
+HMWO,HSBC MSCI World UCITS ETF,Developed world,eq,0.15,36.8275,31.705,37.8225,35.7292,-0.79,1.36,11.22,9.6,12.7,-19.0,,,0.01,56.0,GBP,GBp,2026-12-03
+VEVE,Vanguard FTSE Developed World UCITS ETF USD Distributing,Developed world,eq,,107.2,91.92,110.42,104.1748,-0.88,1.06,13.73,11.4,12.7,-18.3,,,1.36,56.0,GBP,GBP,2026-12-03
+VHVG,Vanguard FTSE Developed World UCITS ETF USD Accumulation,Developed world,eq,,113.34,96.47,116.76,109.7305,-0.91,1.03,13.7,11.4,12.5,-18.0,,,0.0,56.0,GBP,GBP,2026-12-03
+WLDS,iShares MSCI World Small Cap UCITS ETF USD (Acc),Global small cap,eq,0.35,7.795,6.717,7.974,7.5725,-0.79,1.47,16.58,7.7,14.4,-21.6,,,0.0,60.0,GBP,GBP,2026-12-03
+AVGS,Avantis Global Small Cap Value UCITS ETF USD Acc,Global small value,eq,0.39,21.2463,17.7124,22.1374,20.8983,-3.83,2.22,19.44,,17.2,-22.0,11.3,,0.0,51.0,GBP,USD,2026-12-03
+MVOL,iShares Edge MSCI World Minimum Volatility UCITS ETF USD (Acc),Global min volatility,eq,0.3,61.7737,53.2718,61.7737,56.8743,5.58,12.28,11.87,7.1,10.8,-11.2,19.7,,0.0,65.0,GBP,USD,2026-12-03
+IWFQ,iShares Edge MSCI World Quality Factor UCITS ETF USD (Acc),Global quality factor,eq,0.3,67.7,57.73,68.93,64.7476,1.38,5.57,14.11,9.9,12.1,-18.0,,,0.0,55.0,GBP,GBp,2026-12-03
+IWFV,iShares Edge MSCI World Value Factor UCITS ETF USD (Acc),Global value factor,eq,0.3,58.68,43.77,62.18,56.4293,-3.98,-3.04,34.56,16.7,14.2,-13.8,,,0.0,57.0,GBP,GBp,2026-12-03
+IWFM,iShares Edge MSCI World Momentum Factor UCITS ETF USD (Acc),Global momentum factor,eq,0.3,79.18,68.88,93.9,82.4354,-6.9,-11.32,10.68,10.0,19.8,-25.1,,,0.0,54.0,GBP,GBp,2026-12-03
+VUSA,Vanguard S&P 500 UCITS ETF,US large cap blend,eq,,108.315,91.4475,112.015,104.4936,-0.02,1.75,12.26,12.0,13.8,-20.9,,,0.94,55.0,GBP,GBP,2026-12-03
+VUAG,Vanguard S&P 500 UCITS ETF USD Accumulation,US large cap blend,eq,,110.62,92.98,114.36,106.4354,0.0,1.77,12.27,12.0,13.8,-20.9,,,0.0,55.0,GBP,GBP,2026-12-03
+CSP1,iShares Core S&P 500 UCITS ETF USD (Acc),US large cap blend,eq,0.07,616.87,518.44,637.82,593.516,-0.02,1.76,12.27,12.0,13.7,-20.8,,,0.0,55.0,GBP,GBp,2026-12-03
+IUSA,iShares Core S&P 500 UCITS ETF B,US large cap blend,eq,0.07,56.9225,48.0525,73.8225,55.2586,-0.27,1.29,11.25,10.7,26.6,-22.9,,,0.01,45.0,GBP,GBp,2026-12-03
+SPXP,Invesco S&P 500 UCITS ETF,US large cap blend,eq,0.05,11.494,9.653,11.882,11.0547,-0.02,1.79,12.58,12.2,13.7,-20.8,,,0.0,55.0,GBP,GBp,2026-12-03
+HSPX,HSBC S&P 500 UCITS ETF,US large cap blend,eq,0.09,57.724,48.738,59.706,55.6914,-0.06,1.26,11.2,10.7,13.7,-21.2,,,0.01,55.0,GBP,GBp,2026-12-03
+IGUS,iShares S&P 500 GBP Hedged UCITS ETF (Acc),US large cap (GBP hedged),eq,0.2,169.58,146.61,179.74,169.0043,-4.52,-2.19,8.16,10.3,14.6,-25.7,23.2,,0.0,49.0,GBP,GBp,2026-12-03
+VNRT,Vanguard FTSE North America UCITS ETF,US total market,eq,,139.4275,117.7025,144.105,134.4437,-0.22,1.89,12.34,11.8,13.8,-21.1,,,0.96,55.0,GBP,GBP,2026-12-03
+XDEW,Xtrackers S&P 500 Equal Weight UCITS ETF 1C,US equal weight,eq,0.2,94.3791,78.8529,94.397,87.3066,4.04,9.12,18.43,9.1,19.7,-19.3,20.7,,0.0,63.0,GBP,USD,2026-12-03
+SPY4,State Street SPDR S&P 400 US Mid Cap UCITS ETF,US mid cap,eq,0.3,88.5069,76.4767,90.4413,85.1819,1.5,1.94,14.63,7.9,18.0,-26.3,19.4,,0.0,62.0,GBP,USD,2026-12-03
+R2US,State Street SPDR Russell 2000 US Small Cap UCITS ETF,US small cap,eq,0.3,62.5752,53.3454,67.0307,61.5016,-2.72,-0.37,14.13,6.5,20.9,-30.0,14.9,,0.0,58.0,GBP,USD,2026-12-03
+IUQA,iShares Edge MSCI USA Quality Factor UCITS ETF USD (Acc),US quality factor,eq,0.2,14.2104,11.9004,14.5225,13.52,1.7,5.48,12.76,11.0,14.6,-20.6,25.6,,0.0,55.0,GBP,USD,2026-12-03
+MOGB,VanEck Morningstar US ESG Wide Moat UCITS ETF,US wide moat,eq,0.49,54.16,43.89,54.535,48.6353,4.19,17.23,12.52,6.2,13.9,-22.7,,,0.0,60.0,GBP,GBP,2026-12-03
+EQQQ,Invesco EQQQ NASDAQ-100 UCITS ETF,US growth (Nasdaq 100),eq,0.3,521.44,428.81,576.62,515.2819,-2.16,-6.33,11.22,12.4,19.3,-28.1,,,0.0,54.0,GBP,GBp,2026-12-03
+CNX1,iShares NASDAQ 100 UCITS ETF USD (Acc),US growth (Nasdaq 100),eq,0.3,1225.7,1006.3,1355.3,1210.4942,-2.07,-6.23,11.54,12.8,19.4,-27.5,,,0.0,54.0,GBP,GBp,2026-12-03
+IITU,iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc),Sector: tech,eq,0.15,35.45,27.92,41.83,35.645,-6.81,-10.05,12.11,17.7,23.9,-28.0,,,0.0,50.0,GBP,GBp,2026-12-03
+IUFS,iShares S&P 500 Financials Sector UCITS ETF USD (Acc),Sector: financials,eq,0.15,12.9273,10.6632,13.1241,11.9808,0.9,16.61,9.44,10.2,17.1,-19.1,15.3,,0.0,55.0,GBP,USD,2026-12-03
+IUHC,iShares S&P 500 Health Care Sector UCITS ETF USD (Acc),Sector: health,eq,0.15,11.3244,8.4698,11.5878,9.7686,9.5,28.57,20.73,8.9,16.1,-19.7,29.7,,0.0,54.0,GBP,USD,2026-12-03
+IUES,iShares S&P 500 Energy Sector UCITS ETF USD (Acc),Sector: energy,eq,0.15,10.3226,6.8102,11.0886,9.4599,1.34,12.55,44.06,22.2,23.1,-24.6,15.8,,0.0,54.0,GBP,USD,2026-12-03
+USDV,State Street SPDR S&P US Dividend Aristocrats UCITS ETF Dis,US dividend growth,eq,0.35,69.55,57.12,69.56,63.2536,9.26,14.6,22.56,8.6,11.4,-16.3,,,2.17,70.0,GBP,GBP,2026-12-03
+FUSD,Fidelity US Quality Income UCITS ETF Inc,US dividend income,eq,0.3,10.2378,8.841,10.4591,9.8838,0.1,4.51,11.9,11.4,13.9,-20.2,21.3,,1.39,53.0,GBP,USD,2026-12-03
+JEGP,JPM Global Equity Premium Income Active UCITS ETF - USD (dist),Covered-call income,eq,0.35,20.735,18.816,21.005,19.6682,6.48,13.9,12.02,,15.1,-21.0,,,8.32,66.0,GBP,GBp,2026-12-03
+SMGB,VanEck Semiconductor UCITS ETF,Sector: semiconductors,eq,0.35,68.32,43.47,94.19,72.8866,-9.29,-22.31,47.43,25.9,37.5,-41.1,,,0.0,52.0,GBP,GBP,2026-12-03
+SEMI,iShares MSCI Global Semiconductors UCITS ETF USD Acc,Sector: semiconductors,eq,0.35,12.772,7.773,18.366,13.6577,-9.47,-24.08,55.5,17.5,39.6,-45.2,,,0.0,52.0,GBP,GBP,2026-12-03
+INRG,iShares Global Clean Energy Transition UCITS ETF USD (Dist),Clean energy,eq,0.65,6.8275,6.0125,10.055,7.9219,-8.81,-31.31,-3.97,-6.4,33.9,-58.5,,,0.01,55.0,GBP,GBp,2026-12-03
+HEAL,iShares Healthcare Innovation UCITS ETF USD (Acc),Healthcare innovation,eq,0.4,8.8199,6.2091,8.8512,7.321,11.04,35.35,28.69,5.2,18.2,-31.0,25.0,,0.0,63.0,GBP,USD,2026-12-03
+RBOT,iShares Automation & Robotics UCITS ETF USD (Acc),Robotics & automation,eq,0.4,14.7422,11.2401,17.3884,14.7443,-6.57,-5.93,19.05,7.3,25.0,-33.1,29.7,,0.0,52.0,GBP,USD,2026-12-03
+ISPY,L&G Cyber Security UCITS ETF,Cyber security,eq,0.69,42.87,20.26,42.87,30.8443,30.38,30.86,78.51,18.6,28.2,-28.2,,,0.0,69.0,GBP,GBp,2026-12-03
+AIAG,L&G Artificial Intelligence UCITS ETF,Artificial intelligence,eq,0.49,27.8,19.098,33.71,26.9403,-4.83,-7.35,30.21,14.6,28.6,-37.9,,,0.0,53.0,GBP,GBp,2026-12-03
+ESGB,VanEck Video Gaming and eSports UCITS ETF A USD,Video gaming,eq,0.55,50.87,42.67,53.47,46.5158,7.75,15.09,-4.76,9.9,19.3,-34.4,,,0.0,53.0,GBP,GBP,2026-12-03
+DFNG,VanEck Defense ETF A USD Acc,Defence,eq,0.55,45.4,39.075,55.55,46.4403,1.35,-2.97,4.7,,22.8,-29.7,,,0.0,67.0,GBP,GBP,2026-12-03
+WDEP,WisdomTree Europe Defence UCITS ETF - EUR Acc,Defence,eq,0.4,26.945,23.755,30.8375,27.032,0.2,3.81,7.91,,32.4,-25.5,,,0.0,64.0,GBP,GBp,2026-12-03
+NUCG,VanEck Uranium and Nuclear Technologies UCITS ETF A USD Acc,Uranium & nuclear,eq,0.55,31.005,25.92,50.22,39.8623,-23.58,-30.31,-24.98,,36.9,-50.2,,,0.0,54.0,GBP,GBP,2026-12-03
+DAGB,VanEck Crypto& Blockchain Innovators ETF A USD Acc,Crypto & blockchain stocks,eq,0.65,6.573,5.575,12.03,9.4077,-37.71,-43.59,-32.62,-11.7,68.3,-88.1,,,0.0,45.0,GBP,GBP,2026-12-03
+IB1T,iShares Bitcoin ETP,Crypto: bitcoin,eq,,4.1823,4.1823,7.2255,5.3411,-29.91,-15.01,-39.5,,42.3,-51.7,,,0.0,28.0,GBP,GBP,2026-12-03
+ISF,iShares Core FTSE 100 UCITS ETF GBP (Dist),UK large cap (FTSE 100),eq,0.07,10.672,9.4,10.676,10.3296,0.48,4.81,12.57,8.9,11.5,-13.2,16.6,,3.05,62.0,GBP,GBp,2026-12-03
+CUKX,iShares VII PLC - iShares Core FTSE 100 ETF GBP Acc,UK large cap (FTSE 100),eq,0.07,226.45,194.04,226.45,216.4847,1.41,7.5,16.16,12.8,11.4,-12.9,16.6,,0.0,62.0,GBP,GBp,2026-12-03
+VUKE,Vanguard FTSE 100 UCITS ETF,UK large cap (FTSE 100),eq,,47.54,42.17,47.595,45.9409,1.39,7.4,15.79,12.7,11.4,-12.8,15.3,,3.11,62.0,GBP,GBP,2026-12-03
+VUKG,Vanguard FTSE 100 UCITS ETF GBP Accumulation,UK large cap (FTSE 100),eq,,59.1,50.79,59.1,56.5288,1.34,7.38,15.81,12.9,11.6,-12.2,15.3,,1.24,62.0,GBP,GBP,2026-12-03
+VMID,Vanguard FTSE 250 UCITS ETF,UK mid cap (FTSE 250),eq,,37.275,31.905,38.305,35.9644,0.03,7.13,14.66,4.7,12.9,-28.8,15.4,,3.42,52.0,GBP,GBP,2026-12-03
+VMIG,Vanguard FTSE 250 UCITS ETF GBP Accumulation,UK mid cap (FTSE 250),eq,,46.56,38.99,47.645,44.4183,0.05,7.06,14.65,4.9,13.0,-28.8,15.4,,1.22,52.0,GBP,GBP,2026-12-03
+MIDD,iShares FTSE 250 UCITS ETF GBP (Dist),UK mid cap (FTSE 250),eq,0.4,22.57,19.376,23.2,21.8088,-0.91,4.44,10.46,1.1,13.2,-30.5,15.4,,3.12,52.0,GBP,GBp,2026-12-03
+IUKD,iShares UK Dividend UCITS ETF GBP (Dist),UK dividend,eq,0.4,10.18,8.924,10.508,10.0347,-1.34,3.24,11.57,6.8,12.2,-24.0,14.5,,4.61,54.0,GBP,GBp,2026-12-03
+UKDV,State Street SPDR S&P UK Dividend Aristocrats UCITS ETF,UK dividend,eq,0.3,13.63,11.544,13.942,12.9914,2.79,13.02,20.82,8.8,13.3,-18.6,16.8,,3.62,58.0,GBP,GBP,2026-12-03
+VEUR,Vanguard FTSE Developed Europe UCITS ETF,Europe,eq,,42.485,38.38,43.8,41.9402,-1.33,3.11,11.78,10.1,12.2,-16.1,,,2.77,57.0,GBP,GBP,2026-12-03
+VERX,Vanguard FTSE Developed Europe ex UK UCITS ETF Distributing,Europe ex UK,eq,,42.22,38.085,43.985,41.9461,-2.17,1.85,10.63,9.1,13.0,-19.2,,,2.63,56.0,GBP,GBP,2026-12-03
+IMEU,iShares Core MSCI Europe UCITS ETF EUR (Dist),Europe,eq,0.12,34.115,30.885,35.365,33.7449,-1.63,1.98,9.04,7.1,12.1,-17.3,,,0.03,56.0,GBP,GBp,2026-12-03
+VJPN,Vanguard FTSE Japan UCITS ETF USD Distributing,Japan,eq,,38.41,32.6975,40.575,37.5256,-2.35,1.49,19.01,9.7,17.6,-15.8,,,1.88,59.0,GBP,GBP,2026-12-03
+IJPN,iShares MSCI Japan UCITS ETF USD (Dist),Japan,eq,0.59,18.53,15.78,19.66,18.0588,-2.32,0.85,17.74,7.8,18.1,-17.2,,,0.02,59.0,GBP,GBp,2026-12-03
+VAPX,Vanguard FTSE Developed Asia Pacific ex Japan UCITS ETF USD Distributing,Asia Pacific ex Japan,eq,,31.53,23.24,38.145,32.181,-6.67,-13.9,37.5,11.6,22.1,-28.2,,,2.29,58.0,GBP,GBP,2026-12-03
+IAPD,iShares Asia Pacific Dividend UCITS ETF USD (Dist),Asia Pacific dividend,eq,0.59,23.86,20.485,24.46,23.5296,-2.15,1.63,13.64,6.7,12.5,-18.4,,,0.04,57.0,GBP,GBp,2026-12-03
+VFEM,Vanguard FTSE Emerging Markets UCITS ETF USD Distributing,Emerging markets,eq,,58.25,53.865,63.625,59.8748,-5.39,-4.93,7.2,6.0,15.5,-17.2,,,2.22,53.0,GBP,GBP,2026-12-03
+EMIM,iShares Core MSCI EM IMI UCITS ETF USD (Acc),Emerging markets,eq,0.18,38.3,32.42,43.76,39.1082,-6.17,-9.48,16.03,7.7,18.2,-22.0,,,0.0,55.0,GBP,GBp,2026-12-03
+IEEM,iShares MSCI EM UCITS ETF USD (Dist),Emerging markets,eq,0.18,46.5125,39.455,53.6675,47.6019,-6.25,-10.45,15.47,5.5,18.9,-22.9,,,0.02,55.0,GBP,GBp,2026-12-03
+FRIN,Franklin FTSE India UCITS ETF,India,eq,0.19,33.55,28.63,33.935,30.6487,8.33,13.57,0.78,5.2,14.6,-22.4,,,0.0,68.0,GBP,GBP,2026-12-03
+HMCH,HSBC MSCI China UCITS ETF,China,eq,0.3,4.971,4.755,6.58,5.5579,-9.82,-13.61,-21.3,-4.9,23.4,-41.9,,,0.02,45.0,GBP,GBp,2026-12-03
+VHYL,Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Distributing,Global dividend income,eq,0.29,70.515,60.305,70.67,67.6716,0.34,6.44,20.38,12.2,9.9,-12.8,,,2.69,60.0,GBP,GBP,2026-12-03
+VHYG,Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulation,Global dividend income,eq,,81.54,67.55,81.66,77.5549,0.39,6.42,20.5,12.2,10.1,-12.8,,,0.0,60.0,GBP,GBP,2026-12-03
+GBDV,State Street SPDR S&P Global Dividend Aristocrats UCITS ETF,Global dividend growth,eq,0.45,29.88,27.1,30.96,29.2529,0.57,6.98,13.73,8.2,10.3,-16.2,,,4.0,58.0,GBP,GBP,2026-12-03
+IGLT,iShares Core UK Gilts UCITS ETF GBP (Dist),Bonds: UK gilts,bond,0.07,9.4675,9.4,10.16,9.6707,0.91,1.01,-0.09,-4.5,7.0,-33.5,,,4.49,41.0,GBP,GBP,2026-12-03
+VGOV,Vanguard U.K. Gilt UCITS ETF,Bonds: UK gilts,bond,,15.329,15.073,16.368,15.5137,0.86,0.88,-0.61,-6.2,7.3,-37.4,,,4.65,50.0,GBP,GBP,2026-12-03
+GILS,Amundi Core UK Government Bond UCITS ETF Dist,Bonds: UK gilts,bond,0.05,5.055,4.8787,5.1882,5.0007,0.97,1.71,-2.6,-6.9,6.8,-34.7,,,3.15,53.0,GBP,GBp,2026-12-03
+IGLS,iShares UK Gilts 0-5yr UCITS ETF GBP (Dist),Bonds: short UK gilts,bond,0.07,126.0,124.57,129.37,126.0542,0.44,1.27,1.92,1.7,2.1,-8.4,,,3.97,58.0,GBP,GBP,2026-12-03
+INXG,iShares £ Index-Linked Gilts UCITS ETF GBP (Dist),Bonds: index-linked gilts,bond,0.1,10.486,10.442,11.844,11.0164,0.38,0.1,-0.23,-10.7,10.1,-50.9,,,7.48,36.0,GBP,GBP,2026-12-03
+SLXX,iShares Core £ Corp Bond UCITS ETF GBP (Dist),Bonds: sterling corporate,bond,0.2,118.32,116.68,124.87,119.8156,-0.18,0.06,0.08,-1.2,5.5,-28.8,,,5.21,53.0,GBP,GBP,2026-12-03
+IS15,iShares £ Corp Bond 0-5yr UCITS ETF GBP (Dist),Bonds: short sterling corporate,bond,0.2,100.33,99.27,104.14,101.3305,0.25,1.17,2.24,2.7,2.8,-11.6,15.4,,4.74,55.0,GBP,GBP,2026-12-03
+ERNS,iShares £ Ultrashort Bond UCITS ETF GBP (Dist),Bonds: ultra-short,bond,0.09,101.36,100.39,102.8,101.0709,0.88,2.0,3.99,4.0,0.8,-0.4,,,5.29,64.0,GBP,GBP,2026-12-03
+CSH2,Multi Units Luxembourg - Amundi Smart Overnight Return GBP Hedged UCITS ETF Acc,Bonds: cash / overnight,bond,0.1,5.054,4.8484,5.054,4.9728,1.06,2.13,4.27,4.1,0.4,-0.2,0.1,,0.0,91.0,GBP,GBp,2026-12-03
+VAGP,Vanguard Global Aggregate Bond UCITS ETF GBP Hedged Income,Bonds: global aggregate (GBP hedged),bond,,21.805,21.53,22.91,22.1787,-0.13,-0.46,-0.38,-0.6,4.0,-16.9,,,3.68,46.0,GBP,GBP,2026-12-03
+VAGS,Vanguard Global Aggregate Bond UCITS ETF GBP Hedged Accumulation,Bonds: global aggregate (GBP hedged),bond,,25.705,25.18,26.23,25.7477,-0.16,-0.56,-0.4,-0.5,4.1,-16.9,,,1.52,52.0,GBP,GBP,2026-12-03
+IDTG,iShares $ Treasury Bond 20+yr UCITS ETF GBP Hedged (Dist),Bonds: long US Treasury,bond,0.1,2.755,2.6375,3.085,2.8665,-2.24,-4.21,-5.79,-9.6,12.4,-44.3,,,4.81,44.0,GBP,GBP,2026-12-03
+IBTS,iShares $ Treasury Bond 1-3yr UCITS ETF USD (Dist),Bonds: short US Treasury,bond,0.07,97.21,93.39,97.9,95.1133,4.62,4.56,4.63,2.5,6.2,-16.3,,,3.94,69.0,GBP,GBP,2026-12-03
+VUCP,Vanguard USD Corporate Bond UCITS ETF,Bonds: US corporate,bond,,34.87,33.77,36.0725,34.8007,3.36,1.9,1.73,0.3,6.7,-12.6,,,5.26,62.0,GBP,GBP,2026-12-03
+GHYS,iShares Global High Yield Corp Bond GBP Hedged UCITS ETF (Dist),Bonds: high yield (GBP hedged),hy,0.55,85.53,84.63,90.53,88.0776,-2.0,-0.94,-0.76,3.0,4.6,-14.5,10.3,,6.03,50.0,GBP,GBP,2026-12-03
+SEMB,iShares J.P. Morgan $ EM Bond UCITS ETF USD (Dist),Bonds: emerging markets,hy,0.45,66.9,65.61,70.62,67.9772,-0.8,-2.9,-4.69,-3.9,7.0,-21.7,,,0.06,55.0,GBP,GBp,2026-12-03
+SGLN,iShares Physical Gold ETC,Gold,gold,,56.04,51.23,76.9,63.1558,-13.17,-12.63,-8.83,16.4,20.2,-33.4,,,0.0,51.0,GBP,GBp,2026-12-03
+PHGP,WisdomTree Physical Gold,Gold,gold,,267.73,244.76,368.02,301.9458,-13.22,-12.7,-9.03,16.1,20.0,-33.5,,,0.0,51.0,GBP,GBp,2026-12-03
+SGLP,Invesco Physical Gold ETC,Gold,gold,,278.18,254.23,381.19,313.1949,-13.05,-12.55,-8.72,16.4,20.0,-33.3,,,0.0,51.0,GBP,GBp,2026-12-03
+PHSP,WisdomTree Physical Silver,Silver,gold,,32.4775,26.9,75.375,44.7097,-28.09,-34.69,-19.19,15.6,41.3,-64.3,,,0.0,50.0,GBP,GBp,2026-12-03
+ICOM,iShares Diversified Commodity Swap UCITS ETF,Commodities (broad),gold,0.19,7.5368,5.8387,8.2694,7.4645,-4.62,0.15,23.65,10.7,16.0,-28.5,,,0.0,51.0,GBP,USD,2026-12-03
+GDGB,VanEck Gold Miners UCITS ETF,Gold miners,eq,0.53,71.44,59.86,96.75,74.2085,-15.64,-1.24,3.78,23.9,38.8,-38.1,,,0.0,57.0,GBP,GBP,2026-12-03
+GJGB,VanEck Junior Gold Miners UCITS ETF,Junior gold miners,eq,0.55,69.93,57.68,105.39,78.2598,-22.4,-8.3,-3.84,21.8,43.5,-45.3,,,0.0,55.0,GBP,GBP,2026-12-03
+IWDP,iShares Developed Markets Property Yield UCITS ETF USD (Dist),Global property,reit,0.59,18.915,17.69,20.325,18.9554,0.75,0.36,5.58,-2.7,12.2,-30.3,,,0.03,59.0,GBP,GBp,2026-12-03
+IUKP,iShares UK Property UCITS ETF GBP (Dist),UK property,reit,0.4,4.4365,3.7645,4.7285,4.3027,0.19,10.11,6.25,-7.5,18.2,-45.6,13.9,,4.27,53.0,GBP,GBp,2026-12-03
+IUSP,iShares US Property Yield UCITS ETF USD (Dist),US property,reit,0.4,24.48,21.37,26.2,24.0864,2.35,1.31,12.37,-0.9,14.7,-31.3,,,0.03,58.0,GBP,GBp,2026-12-03
