@@ -18,7 +18,7 @@
  "AIAG": {
   "currency": "GBp",
   "expense_ratio": 0.49,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "L&G Artificial Intelligence UCITS ETF",
   "pe": null,
   "yield": 0.0
@@ -34,9 +34,9 @@
  "AVGS": {
   "currency": "USD",
   "expense_ratio": 0.39,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Avantis Global Small Cap Value UCITS ETF USD Acc",
-  "pe": 10.626075,
+  "pe": 10.778108,
   "yield": 0.0
  },
  "AVUV": {
@@ -98,7 +98,7 @@
  "CNX1": {
   "currency": "GBp",
   "expense_ratio": 0.3,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares NASDAQ 100 UCITS ETF USD (Acc)",
   "pe": null,
   "yield": 0.0
@@ -106,15 +106,15 @@
  "CSH2": {
   "currency": "GBp",
   "expense_ratio": 0.1,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Multi Units Luxembourg - Amundi Smart Overnight Return GBP Hedged UCITS ETF Acc",
-  "pe": 0.11451014,
+  "pe": 0.11463461,
   "yield": 0.0
  },
  "CSP1": {
   "currency": "GBp",
   "expense_ratio": 0.07,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Core S&P 500 UCITS ETF USD (Acc)",
   "pe": null,
   "yield": 0.0
@@ -122,15 +122,15 @@
  "CUKX": {
   "currency": "GBp",
   "expense_ratio": 0.07,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares VII PLC - iShares Core FTSE 100 ETF GBP Acc",
-  "pe": 13.200589,
+  "pe": 13.32577,
   "yield": 0.0
  },
  "DAGB": {
   "currency": "GBP",
   "expense_ratio": 0.65,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "VanEck Crypto& Blockchain Innovators ETF A USD Acc",
   "pe": null,
   "yield": 0.0
@@ -146,7 +146,7 @@
  "DFNG": {
   "currency": "GBP",
   "expense_ratio": 0.55,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "VanEck Defense ETF A USD Acc",
   "pe": null,
   "yield": 0.0
@@ -202,7 +202,7 @@
  "EMIM": {
   "currency": "GBp",
   "expense_ratio": 0.18,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Core MSCI EM IMI UCITS ETF USD (Acc)",
   "pe": null,
   "yield": 0.0
@@ -210,7 +210,7 @@
  "EQQQ": {
   "currency": "GBp",
   "expense_ratio": 0.3,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Invesco EQQQ NASDAQ-100 UCITS ETF",
   "pe": null,
   "yield": 0.25
@@ -218,7 +218,7 @@
  "ERNS": {
   "currency": "GBP",
   "expense_ratio": 0.09,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares \u00a3 Ultrashort Bond UCITS ETF GBP (Dist)",
   "pe": null,
   "yield": 5.2800003
@@ -226,7 +226,7 @@
  "ESGB": {
   "currency": "GBP",
   "expense_ratio": 0.55,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "VanEck Video Gaming and eSports UCITS ETF A USD",
   "pe": null,
   "yield": 0.0
@@ -242,7 +242,7 @@
  "FRIN": {
   "currency": "GBP",
   "expense_ratio": 0.19,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Franklin FTSE India UCITS ETF",
   "pe": null,
   "yield": 0.0
@@ -250,15 +250,15 @@
  "FUSD": {
   "currency": "USD",
   "expense_ratio": 0.3,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Fidelity US Quality Income UCITS ETF Inc",
-  "pe": 19.96963,
+  "pe": 20.45429,
   "yield": 1.45000005
  },
  "FWRG": {
   "currency": "GBp",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Invesco FTSE All-World UCITS ETF USD Accumulation",
   "pe": null,
   "yield": 0.0
@@ -266,7 +266,7 @@
  "GBDV": {
   "currency": "GBP",
   "expense_ratio": 0.45,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "State Street SPDR S&P Global Dividend Aristocrats UCITS ETF",
   "pe": null,
   "yield": 3.9899999999999998
@@ -274,7 +274,7 @@
  "GDGB": {
   "currency": "GBP",
   "expense_ratio": 0.53,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "VanEck Gold Miners UCITS ETF",
   "pe": null,
   "yield": 0.0
@@ -290,15 +290,15 @@
  "GHYS": {
   "currency": "GBP",
   "expense_ratio": 0.55,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Global High Yield Corp Bond GBP Hedged UCITS ETF (Dist)",
-  "pe": 10.3252125,
+  "pe": 10.382144,
   "yield": 6.0300004
  },
  "GILS": {
   "currency": "GBp",
   "expense_ratio": 0.05,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Amundi Core UK Government Bond UCITS ETF Dist",
   "pe": null,
   "yield": 3.1199999999999997
@@ -306,7 +306,7 @@
  "GJGB": {
   "currency": "GBP",
   "expense_ratio": 0.55,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "VanEck Junior Gold Miners UCITS ETF",
   "pe": null,
   "yield": 0.0
@@ -338,15 +338,15 @@
  "HEAL": {
   "currency": "USD",
   "expense_ratio": 0.4,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Healthcare Innovation UCITS ETF USD (Acc)",
-  "pe": 28.116915,
+  "pe": 28.811003,
   "yield": 0.0
  },
  "HMCH": {
   "currency": "GBp",
   "expense_ratio": 0.3,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "HSBC MSCI China UCITS ETF",
   "pe": null,
   "yield": 2.07
@@ -354,7 +354,7 @@
  "HMWO": {
   "currency": "GBp",
   "expense_ratio": 0.15,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "HSBC MSCI World UCITS ETF",
   "pe": null,
   "yield": 1.25
@@ -362,7 +362,7 @@
  "HSPX": {
   "currency": "GBp",
   "expense_ratio": 0.09,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "HSBC S&P 500 UCITS ETF",
   "pe": null,
   "yield": 0.89
@@ -370,7 +370,7 @@
  "IAPD": {
   "currency": "GBp",
   "expense_ratio": 0.59,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Asia Pacific Dividend UCITS ETF USD (Dist)",
   "pe": null,
   "yield": 4.37
@@ -386,7 +386,7 @@
  "IB1T": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Bitcoin ETP",
   "pe": null,
   "yield": null
@@ -402,7 +402,7 @@
  "IBTS": {
   "currency": "GBP",
   "expense_ratio": 0.07,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares $ Treasury Bond 1-3yr UCITS ETF USD (Dist)",
   "pe": null,
   "yield": 3.9
@@ -410,7 +410,7 @@
  "ICOM": {
   "currency": "USD",
   "expense_ratio": 0.19,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Diversified Commodity Swap UCITS ETF",
   "pe": null,
   "yield": 0.0
@@ -426,7 +426,7 @@
  "IDTG": {
   "currency": "GBP",
   "expense_ratio": 0.1,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares $ Treasury Bond 20+yr UCITS ETF GBP Hedged (Dist)",
   "pe": null,
   "yield": 4.81
@@ -434,7 +434,7 @@
  "IEEM": {
   "currency": "GBp",
   "expense_ratio": 0.18,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares MSCI EM UCITS ETF USD (Dist)",
   "pe": null,
   "yield": 1.73
@@ -466,7 +466,7 @@
  "IGLS": {
   "currency": "GBP",
   "expense_ratio": 0.07,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares UK Gilts 0-5yr UCITS ETF GBP (Dist)",
   "pe": null,
   "yield": 3.95
@@ -474,7 +474,7 @@
  "IGLT": {
   "currency": "GBP",
   "expense_ratio": 0.07,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Core UK Gilts UCITS ETF GBP (Dist)",
   "pe": null,
   "yield": 4.5900002
@@ -482,15 +482,15 @@
  "IGUS": {
   "currency": "GBp",
   "expense_ratio": 0.2,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares S&P 500 GBP Hedged UCITS ETF (Acc)",
-  "pe": 21.359718,
+  "pe": 22.100632,
   "yield": 0.0
  },
  "IITU": {
   "currency": "GBp",
   "expense_ratio": 0.15,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc)",
   "pe": null,
   "yield": 0.0
@@ -506,7 +506,7 @@
  "IJPN": {
   "currency": "GBp",
   "expense_ratio": 0.59,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares MSCI Japan UCITS ETF USD (Dist)",
   "pe": null,
   "yield": 1.6
@@ -522,7 +522,7 @@
  "IMEU": {
   "currency": "GBp",
   "expense_ratio": 0.12,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Core MSCI Europe UCITS ETF EUR (Dist)",
   "pe": null,
   "yield": 2.5100000000000002
@@ -530,7 +530,7 @@
  "INRG": {
   "currency": "GBp",
   "expense_ratio": 0.65,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Global Clean Energy Transition UCITS ETF USD (Dist)",
   "pe": null,
   "yield": 0.66000004
@@ -538,7 +538,7 @@
  "INXG": {
   "currency": "GBP",
   "expense_ratio": 0.1,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares \u00a3 Index-Linked Gilts UCITS ETF GBP (Dist)",
   "pe": null,
   "yield": 7.48
@@ -546,23 +546,23 @@
  "IS15": {
   "currency": "GBP",
   "expense_ratio": 0.2,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares \u00a3 Corp Bond 0-5yr UCITS ETF GBP (Dist)",
-  "pe": 14.908034,
+  "pe": 14.938081,
   "yield": 4.7199998
  },
  "ISF": {
   "currency": "GBp",
   "expense_ratio": 0.07,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Core FTSE 100 UCITS ETF GBP (Dist)",
-  "pe": 13.205024,
+  "pe": 13.293681,
   "yield": 3.05
  },
  "ISPY": {
   "currency": "GBp",
   "expense_ratio": 0.69,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "L&G Cyber Security UCITS ETF",
   "pe": null,
   "yield": 0.0
@@ -578,55 +578,55 @@
  "IUES": {
   "currency": "USD",
   "expense_ratio": 0.15,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares S&P 500 Energy Sector UCITS ETF USD (Acc)",
-  "pe": 12.766584,
+  "pe": 13.637739,
   "yield": 0.0
  },
  "IUFS": {
   "currency": "USD",
   "expense_ratio": 0.15,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares S&P 500 Financials Sector UCITS ETF USD (Acc)",
-  "pe": 15.305961,
+  "pe": 15.693151,
   "yield": 0.0
  },
  "IUHC": {
   "currency": "USD",
   "expense_ratio": 0.15,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares S&P 500 Health Care Sector UCITS ETF USD (Acc)",
-  "pe": 30.726652,
+  "pe": 30.673767,
   "yield": 0.0
  },
  "IUKD": {
   "currency": "GBp",
   "expense_ratio": 0.4,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares UK Dividend UCITS ETF GBP (Dist)",
-  "pe": 13.419259,
+  "pe": 13.580516,
   "yield": 4.66
  },
  "IUKP": {
   "currency": "GBp",
   "expense_ratio": 0.4,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares UK Property UCITS ETF GBP (Dist)",
-  "pe": 14.0687065,
+  "pe": 14.305333,
   "yield": 4.29
  },
  "IUQA": {
   "currency": "USD",
   "expense_ratio": 0.2,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Edge MSCI USA Quality Factor UCITS ETF USD (Acc)",
-  "pe": 23.069197,
+  "pe": 23.73,
   "yield": 0.0
  },
  "IUSA": {
   "currency": "GBp",
   "expense_ratio": 0.07,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Core S&P 500 UCITS ETF B USD Distributing",
   "pe": null,
   "yield": 0.8999999999999999
@@ -650,7 +650,7 @@
  "IUSP": {
   "currency": "GBp",
   "expense_ratio": 0.4,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares US Property Yield UCITS ETF USD (Dist)",
   "pe": null,
   "yield": 3.1
@@ -698,7 +698,7 @@
  "IWDP": {
   "currency": "GBp",
   "expense_ratio": 0.59,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Developed Markets Property Yield UCITS ETF USD (Dist)",
   "pe": null,
   "yield": 3.1600002000000003
@@ -722,7 +722,7 @@
  "IWFQ": {
   "currency": "GBp",
   "expense_ratio": 0.3,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Edge MSCI World Quality Factor UCITS ETF USD (Acc)",
   "pe": null,
   "yield": 0.0
@@ -730,7 +730,7 @@
  "IWFV": {
   "currency": "GBp",
   "expense_ratio": 0.3,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Edge MSCI World Value Factor UCITS ETF USD (Acc)",
   "pe": null,
   "yield": 0.0
@@ -754,7 +754,7 @@
  "IWRD": {
   "currency": "GBp",
   "expense_ratio": 0.5,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares MSCI World UCITS ETF USD (Dist)",
   "pe": null,
   "yield": 0.8999999999999999
@@ -778,7 +778,7 @@
  "JEGP": {
   "currency": "GBp",
   "expense_ratio": 0.35,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "JPM Global Equity Premium Income Active UCITS ETF - USD (dist)",
   "pe": null,
   "yield": 7.8600004000000006
@@ -826,15 +826,15 @@
  "MIDD": {
   "currency": "GBp",
   "expense_ratio": 0.4,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares FTSE 250 UCITS ETF GBP (Dist)",
-  "pe": 11.339257,
+  "pe": 11.478903,
   "yield": 3.1600002000000003
  },
  "MOGB": {
   "currency": "GBP",
   "expense_ratio": 0.49,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "VanEck Morningstar US ESG Wide Moat UCITS ETF",
   "pe": null,
   "yield": 0.0
@@ -850,15 +850,15 @@
  "MVOL": {
   "currency": "USD",
   "expense_ratio": 0.3,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF USD (Acc)",
-  "pe": 19.47159,
+  "pe": 19.752096,
   "yield": 0.0
  },
  "NUCG": {
   "currency": "GBP",
   "expense_ratio": 0.55,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "VanEck Uranium and Nuclear Technologies UCITS ETF A USD Acc",
   "pe": null,
   "yield": 0.0
@@ -866,7 +866,7 @@
  "PHGP": {
   "currency": "GBp",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "WisdomTree Physical Gold",
   "pe": null,
   "yield": null
@@ -874,7 +874,7 @@
  "PHSP": {
   "currency": "GBp",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "WisdomTree Physical Silver",
   "pe": null,
   "yield": null
@@ -906,17 +906,17 @@
  "R2US": {
   "currency": "USD",
   "expense_ratio": 0.3,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "State Street SPDR Russell 2000 US Small Cap UCITS ETF",
-  "pe": 14.327464,
+  "pe": 14.526713,
   "yield": 0.0
  },
  "RBOT": {
   "currency": "USD",
   "expense_ratio": 0.4,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Automation & Robotics UCITS ETF USD (Acc)",
-  "pe": 28.12888,
+  "pe": 29.098566,
   "yield": 0.0
  },
  "RSP": {
@@ -970,7 +970,7 @@
  "SEMB": {
   "currency": "GBp",
   "expense_ratio": 0.45,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares J.P. Morgan $ EM Bond UCITS ETF USD (Dist)",
   "pe": null,
   "yield": 6.0500003
@@ -978,7 +978,7 @@
  "SEMI": {
   "currency": "GBP",
   "expense_ratio": 0.35,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares MSCI Global Semiconductors UCITS ETF USD Acc",
   "pe": null,
   "yield": 0.0
@@ -986,7 +986,7 @@
  "SGLN": {
   "currency": "GBp",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Physical Gold ETC",
   "pe": null,
   "yield": null
@@ -994,7 +994,7 @@
  "SGLP": {
   "currency": "GBp",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Invesco Physical Gold ETC",
   "pe": null,
   "yield": null
@@ -1018,7 +1018,7 @@
  "SLXX": {
   "currency": "GBP",
   "expense_ratio": 0.2,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Core \u00a3 Corp Bond UCITS ETF GBP (Dist)",
   "pe": null,
   "yield": 5.1599998000000005
@@ -1026,7 +1026,7 @@
  "SMGB": {
   "currency": "GBP",
   "expense_ratio": 0.35,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "VanEck Semiconductor UCITS ETF",
   "pe": null,
   "yield": 0.0
@@ -1058,7 +1058,7 @@
  "SPXP": {
   "currency": "GBp",
   "expense_ratio": 0.05,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Invesco S&P 500 UCITS ETF",
   "pe": null,
   "yield": 0.0
@@ -1106,7 +1106,7 @@
  "SSAC": {
   "currency": "GBp",
   "expense_ratio": 0.2,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares MSCI All Country World UCITS ETF USD Acc",
   "pe": null,
   "yield": 0.0
@@ -1114,7 +1114,7 @@
  "SWDA": {
   "currency": "GBp",
   "expense_ratio": 0.2,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares Core MSCI World UCITS ETF USD (Acc)",
   "pe": null,
   "yield": 0.0
@@ -1138,15 +1138,15 @@
  "UKDV": {
   "currency": "GBP",
   "expense_ratio": 0.3,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "State Street SPDR S&P UK Dividend Aristocrats UCITS ETF",
-  "pe": 16.746195,
+  "pe": 16.91212,
   "yield": 3.5999999999999996
  },
  "USDV": {
   "currency": "GBP",
   "expense_ratio": 0.35,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "State Street SPDR S&P US Dividend Aristocrats UCITS ETF Dis",
   "pe": null,
   "yield": 1.94
@@ -1154,7 +1154,7 @@
  "VAGP": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard Global Aggregate Bond UCITS ETF GBP Hedged Income",
   "pe": null,
   "yield": 3.6999999999999997
@@ -1162,7 +1162,7 @@
  "VAGS": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard Global Aggregate Bond UCITS ETF GBP Hedged Accumulation",
   "pe": null,
   "yield": 1.17999995
@@ -1170,7 +1170,7 @@
  "VAPX": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard FTSE Developed Asia Pacific ex Japan UCITS ETF USD Distributing",
   "pe": null,
   "yield": 2.3699999
@@ -1218,7 +1218,7 @@
  "VERX": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard FTSE Developed Europe ex UK UCITS ETF Distributing",
   "pe": null,
   "yield": 2.56
@@ -1234,7 +1234,7 @@
  "VEUR": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard FTSE Developed Europe UCITS ETF",
   "pe": null,
   "yield": 2.6600001
@@ -1242,7 +1242,7 @@
  "VEVE": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard FTSE Developed World UCITS ETF USD Distributing",
   "pe": null,
   "yield": 1.3300001000000001
@@ -1250,7 +1250,7 @@
  "VFEM": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard FTSE Emerging Markets UCITS ETF USD Distributing",
   "pe": null,
   "yield": 2.29
@@ -1274,7 +1274,7 @@
  "VGOV": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard U.K. Gilt UCITS ETF",
   "pe": null,
   "yield": 4.62
@@ -1306,7 +1306,7 @@
  "VHYG": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulation",
   "pe": null,
   "yield": 0.0
@@ -1314,7 +1314,7 @@
  "VHYL": {
   "currency": "GBP",
   "expense_ratio": 0.29,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Distributing",
   "pe": null,
   "yield": 2.5799999000000002
@@ -1330,7 +1330,7 @@
  "VJPN": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard FTSE Japan UCITS ETF USD Distributing",
   "pe": null,
   "yield": 1.8099998999999998
@@ -1338,17 +1338,17 @@
  "VMID": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard FTSE 250 UCITS ETF",
-  "pe": 15.406361,
+  "pe": 15.561135,
   "yield": 3.45
  },
  "VMIG": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard FTSE 250 UCITS ETF GBP Accumulation",
-  "pe": 15.388558,
+  "pe": 15.677188,
   "yield": 1.23000005
  },
  "VNQ": {
@@ -1362,7 +1362,7 @@
  "VNRT": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard FTSE North America UCITS ETF",
   "pe": null,
   "yield": 0.9199999999999999
@@ -1434,7 +1434,7 @@
  "VUAG": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard S&P 500 UCITS ETF USD Accumulation",
   "pe": null,
   "yield": 0.21
@@ -1442,7 +1442,7 @@
  "VUCP": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard USD Corporate Bond UCITS ETF",
   "pe": null,
   "yield": 5.2800003
@@ -1458,23 +1458,23 @@
  "VUKE": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard FTSE 100 UCITS ETF",
-  "pe": 15.298416,
+  "pe": 15.392282,
   "yield": 3.11
  },
  "VUKG": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard FTSE 100 UCITS ETF GBP Accumulation",
-  "pe": 15.315011,
+  "pe": 15.491366,
   "yield": 1.24
  },
  "VUSA": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard S&P 500 UCITS ETF",
   "pe": null,
   "yield": 0.91
@@ -1498,7 +1498,7 @@
  "VWRL": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard FTSE All-World UCITS ETF",
   "pe": null,
   "yield": 1.39
@@ -1506,7 +1506,7 @@
  "VWRP": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Vanguard FTSE All-World UCITS ETF USD Accumulation",
   "pe": null,
   "yield": 0.0
@@ -1538,7 +1538,7 @@
  "WDEP": {
   "currency": "GBp",
   "expense_ratio": 0.4,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "WisdomTree Europe Defence UCITS ETF - EUR Acc",
   "pe": null,
   "yield": 0.0
@@ -1546,7 +1546,7 @@
  "WLDS": {
   "currency": "GBP",
   "expense_ratio": 0.35,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "iShares MSCI World Small Cap UCITS ETF USD (Acc)",
   "pe": null,
   "yield": 0.0
@@ -1554,9 +1554,9 @@
  "XDEW": {
   "currency": "USD",
   "expense_ratio": 0.2,
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-22",
   "name": "Xtrackers S&P 500 Equal Weight UCITS ETF 1C",
-  "pe": 20.133635,
+  "pe": 20.4334,
   "yield": 0.0
  },
  "XLE": {
@@ -1600,7 +1600,7 @@
   "yield": 1.49
  },
  "_macro": {
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-22",
   "gpr": {
    "as_of": "2026-12-21",
    "median": 93.9,
@@ -1613,73 +1613,49 @@
    "infl5": 3.2699
   },
   "move": {
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "median": 73.8,
-   "now": 88.2,
-   "pct": 63
+   "now": 87.1,
+   "pct": 62
   },
   "pe": {
-   "Asia Pacific": 16.7,
+   "Asia Pacific": 16.8,
    "Emerging": 14.2,
-   "Europe": 15.7,
+   "Europe": 15.8,
    "Japan": 16.8,
-   "UK": 12.6,
-   "US": 22.2,
-   "World": 18.9,
-   "as_of": "2026-12-21"
+   "UK": 12.7,
+   "US": 22.1,
+   "World": 18.8,
+   "as_of": "2026-12-22"
   },
   "spreads": {
    "hy_eu": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "median": 3.1,
-    "now": 3.6,
-    "pct": 89
+    "now": 3.55,
+    "pct": 84
    },
    "hy_us": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "median": 3.02,
-    "now": 3.65,
-    "pct": 95
+    "now": 3.57,
+    "pct": 93
    },
    "ig": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "median": 0.84,
-    "now": 0.97,
-    "pct": 86
+    "now": 0.96,
+    "pct": 85
    }
   },
   "vix": {
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "median": 17.1,
-   "now": 20.8,
-   "pct": 71
+   "now": 19.2,
+   "pct": 64
   }
  },
  "_macro_hist": {
-  "2026-10-22": {
-   "bank": 3.75,
-   "g10": 5.3516,
-   "g20": 5.6687,
-   "g5": 4.9618,
-   "gpr": 176.0,
-   "infl10": 3.3529,
-   "infl5": 3.6292,
-   "move": 100.9,
-   "pe_Asia Pacific": 18.4,
-   "pe_Emerging": 13.2,
-   "pe_Europe": 17.3,
-   "pe_Japan": 14.8,
-   "pe_UK": 17.0,
-   "pe_US": 24.2,
-   "pe_World": 20.4,
-   "sp_hy_eu": 3.38,
-   "sp_hy_us": 3.27,
-   "sp_ig": 0.88,
-   "us10": 4.956999778747559,
-   "us30": 5.296000003814697,
-   "us5": 4.770999908447266,
-   "vix": 18.3
-  },
   "2026-10-23": {
    "bank": 3.75,
    "g10": 5.3337,
@@ -2567,6 +2543,30 @@
    "us30": 5.39900016784668,
    "us5": 4.854000091552734,
    "vix": 20.8
+  },
+  "2026-12-22": {
+   "bank": 4.0,
+   "g10": 5.0,
+   "g20": 5.3978,
+   "g5": 4.6351,
+   "gpr": 148.0,
+   "infl10": 3.1122,
+   "infl5": 3.2699,
+   "move": 87.1,
+   "pe_Asia Pacific": 16.8,
+   "pe_Emerging": 14.2,
+   "pe_Europe": 15.8,
+   "pe_Japan": 16.8,
+   "pe_UK": 12.7,
+   "pe_US": 22.1,
+   "pe_World": 18.8,
+   "sp_hy_eu": 3.55,
+   "sp_hy_us": 3.57,
+   "sp_ig": 0.96,
+   "us10": 5.011000156402588,
+   "us30": 5.409999847412109,
+   "us5": 4.852999687194824,
+   "vix": 19.2
   }
  },
  "_splits": {
@@ -2593,13 +2593,13 @@
  },
  "_yields": {
   "bank": 4.0,
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-22",
   "g10": 5.0,
   "g20": 5.3978,
   "g5": 4.6351,
   "uk_as_of": "2026-12-17",
-  "us10": 5.009999752044678,
-  "us30": 5.39900016784668,
-  "us5": 4.854000091552734
+  "us10": 5.011000156402588,
+  "us30": 5.409999847412109,
+  "us5": 4.852999687194824
  }
 }
