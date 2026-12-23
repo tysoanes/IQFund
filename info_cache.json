@@ -714,7 +714,7 @@
  "IWFM": {
   "currency": "GBp",
   "expense_ratio": 0.3,
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-23",
   "name": "iShares Edge MSCI World Momentum Factor UCITS ETF USD (Acc)",
   "pe": null,
   "yield": 0.0
@@ -1074,9 +1074,9 @@
  "SPY4": {
   "currency": "USD",
   "expense_ratio": 0.3,
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-23",
   "name": "State Street SPDR S&P 400 US Mid Cap UCITS ETF",
-  "pe": 18.020748,
+  "pe": 18.463352,
   "yield": 0.0
  },
  "SPYG": {
@@ -1298,7 +1298,7 @@
  "VHVG": {
   "currency": "GBP",
   "expense_ratio": null,
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-23",
   "name": "Vanguard FTSE Developed World UCITS ETF USD Accumulation",
   "pe": null,
   "yield": 0.0
@@ -1600,7 +1600,7 @@
   "yield": 1.49
  },
  "_macro": {
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-23",
   "gpr": {
    "as_of": "2026-12-21",
    "median": 93.9,
@@ -1613,73 +1613,49 @@
    "infl5": 3.2699
   },
   "move": {
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-23",
    "median": 73.8,
-   "now": 87.1,
+   "now": 86.7,
    "pct": 62
   },
   "pe": {
-   "Asia Pacific": 16.8,
+   "Asia Pacific": 16.9,
    "Emerging": 14.2,
-   "Europe": 15.8,
+   "Europe": 15.9,
    "Japan": 16.8,
-   "UK": 12.7,
-   "US": 22.1,
-   "World": 18.8,
-   "as_of": "2026-12-22"
+   "UK": 12.9,
+   "US": 22.3,
+   "World": 18.9,
+   "as_of": "2026-12-23"
   },
   "spreads": {
    "hy_eu": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "median": 3.1,
-    "now": 3.55,
-    "pct": 84
+    "now": 3.54,
+    "pct": 83
    },
    "hy_us": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "median": 3.02,
-    "now": 3.57,
-    "pct": 93
+    "now": 3.58,
+    "pct": 94
    },
    "ig": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "median": 0.84,
-    "now": 0.96,
-    "pct": 85
+    "now": 0.97,
+    "pct": 87
    }
   },
   "vix": {
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-23",
    "median": 17.1,
-   "now": 19.2,
-   "pct": 64
+   "now": 18.8,
+   "pct": 62
   }
  },
  "_macro_hist": {
-  "2026-10-23": {
-   "bank": 3.75,
-   "g10": 5.3337,
-   "g20": 5.6445,
-   "g5": 4.9505,
-   "gpr": 176.0,
-   "infl10": 3.3823,
-   "infl5": 3.6841,
-   "move": 101.7,
-   "pe_Asia Pacific": 18.4,
-   "pe_Emerging": 13.3,
-   "pe_Europe": 17.2,
-   "pe_Japan": 14.7,
-   "pe_UK": 16.9,
-   "pe_US": 24.2,
-   "pe_World": 20.4,
-   "sp_hy_eu": 3.54,
-   "sp_hy_us": 3.4,
-   "sp_ig": 0.89,
-   "us10": 4.986000061035156,
-   "us30": 5.310999870300293,
-   "us5": 4.807000160217285,
-   "vix": 18.3
-  },
   "2026-10-26": {
    "bank": 3.75,
    "g10": 5.2784,
@@ -2567,6 +2543,30 @@
    "us30": 5.409999847412109,
    "us5": 4.852999687194824,
    "vix": 19.2
+  },
+  "2026-12-23": {
+   "bank": 4.0,
+   "g10": 5.0,
+   "g20": 5.3978,
+   "g5": 4.6351,
+   "gpr": 148.0,
+   "infl10": 3.1122,
+   "infl5": 3.2699,
+   "move": 86.7,
+   "pe_Asia Pacific": 16.9,
+   "pe_Emerging": 14.2,
+   "pe_Europe": 15.9,
+   "pe_Japan": 16.8,
+   "pe_UK": 12.9,
+   "pe_US": 22.3,
+   "pe_World": 18.9,
+   "sp_hy_eu": 3.54,
+   "sp_hy_us": 3.58,
+   "sp_ig": 0.97,
+   "us10": 5.0279998779296875,
+   "us30": 5.425999641418457,
+   "us5": 4.86899995803833,
+   "vix": 18.8
   }
  },
  "_splits": {
@@ -2593,13 +2593,13 @@
  },
  "_yields": {
   "bank": 4.0,
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-23",
   "g10": 5.0,
   "g20": 5.3978,
   "g5": 4.6351,
   "uk_as_of": "2026-12-17",
-  "us10": 5.011000156402588,
-  "us30": 5.409999847412109,
-  "us5": 4.852999687194824
+  "us10": 5.0279998779296875,
+  "us30": 5.425999641418457,
+  "us5": 4.86899995803833
  }
 }
